@@ -1,0 +1,5 @@
+{
+  "name": "AutoArchitect AI",
+  "description": "A professional 2D floor plan generator using Gemini Imagen to create CAD-style architectural layouts based on custom dimensions and room requirements.",
+  "requestFramePermissions": []
+}
